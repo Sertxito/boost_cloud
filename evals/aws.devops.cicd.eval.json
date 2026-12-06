@@ -2,8 +2,29 @@
   "capability": "aws.devops.cicd",
   "version": "0.1.0",
   "checks": [
-    "Assessment is evidence-based",
-    "Risks are prioritized by impact",
-    "Recommendations are implementation-ready"
-  ]
+    {
+      "id": "C01",
+      "criterion": "Assessment is evidence-based",
+      "severity": "required"
+    },
+    {
+      "id": "C02",
+      "criterion": "Risks are prioritized by impact",
+      "severity": "required"
+    },
+    {
+      "id": "C03",
+      "criterion": "Recommendations are implementation-ready",
+      "severity": "required"
+    }
+  ],
+  "category": "aws",
+  "scope": "AWS DevOps and CI/CD",
+  "output": {
+    "required": [
+      "Evidence summary",
+      "Prioritized findings",
+      "Implementation-ready remediation"
+    ]
+  }
 }

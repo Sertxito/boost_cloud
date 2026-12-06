@@ -1,7 +1,7 @@
 # boost-cloud
 
-[![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
-[![Docs Freshness](../../actions/workflows/docs-freshness.yml/badge.svg)](../../actions/workflows/docs-freshness.yml)
+[![CI](https://github.com/Sertxito/boost_cloud/actions/workflows/ci.yml/badge.svg)](https://github.com/Sertxito/boost_cloud/actions/workflows/ci.yml)
+[![Docs Freshness](https://github.com/Sertxito/boost_cloud/actions/workflows/docs-freshness.yml/badge.svg)](https://github.com/Sertxito/boost_cloud/actions/workflows/docs-freshness.yml)
 
 Cloud boost for GitHub Copilot — 36 enterprise capabilities covering Azure and AWS. Standalone: one command installs agents, skills, prompts and instructions where Copilot discovers them.
 
@@ -19,6 +19,7 @@ Every capability is fully wired in `boost.json` — no partial entries, no broke
 See [docs/coverage-matrix.md](docs/coverage-matrix.md) for the full domain breakdown.
 
 ## Quick Start
+
 This boost is **self-contained**: it does not need any runtime, plugin or MCP server. One command copies its assets to the places where GitHub Copilot / VS Code discover them automatically.
 
 ```bash
@@ -34,7 +35,7 @@ npx boost-cloud
 | Skills | `.github/skills/<name>/SKILL.md` and `.agents/skills/<name>/SKILL.md` |
 | Prompts | `.github/prompts/*.prompt.md` |
 | Instructions | `.github/instructions/*.instructions.md` |
-| Global instructions | `.github/copilot-instructions.md` (only if the project has none) |
+| Global instructions | `.github/copilot-instructions.md` (or `.github/instructions/cloud-global.instructions.md` if a project file already exists) |
 
 Options: `--target <dir>`, `--force` (overwrite), `--dry-run`, `--no-agents-dir` (skip `.agents/skills`), `--check` (verify install), `--uninstall`.
 Existing files are never overwritten without `--force`, so several boosts can coexist in the same project.
@@ -101,4 +102,3 @@ Installed assets are prefixed with `cloud-` (e.g. `.github/agents/cloud-<name>.a
 - Nothing that already exists in the target is overwritten: each ignored file is reported with a `[WARN] ... already existed ... IGNORED` message. Use `--force` to overwrite.
 - An existing `.github/copilot-instructions.md` is kept; the boost's global guidance is installed as `cloud-global.instructions.md` instead.
 - Re-running the installer is safe; `--check` and `--uninstall` work from the manifest.
-
