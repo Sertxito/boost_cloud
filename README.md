@@ -19,6 +19,7 @@ Every capability is fully wired in `boost.json` — no partial entries, no broke
 See [docs/coverage-matrix.md](docs/coverage-matrix.md) for the full domain breakdown.
 
 ## Quick Start
+
 This boost is **self-contained**: it does not need any runtime, plugin or MCP server. One command copies its assets to the places where GitHub Copilot / VS Code discover them automatically.
 
 ```bash
@@ -101,4 +102,3 @@ Installed assets are prefixed with `cloud-` (e.g. `.github/agents/cloud-<name>.a
 - Nothing that already exists in the target is overwritten: each ignored file is reported with a `[WARN] ... already existed ... IGNORED` message. Use `--force` to overwrite.
 - An existing `.github/copilot-instructions.md` is kept; the boost's global guidance is installed as `cloud-global.instructions.md` instead.
 - Re-running the installer is safe; `--check` and `--uninstall` work from the manifest.
-
