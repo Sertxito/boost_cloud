@@ -1,7 +1,7 @@
 # boost-cloud
 
-[![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
-[![Docs Freshness](../../actions/workflows/docs-freshness.yml/badge.svg)](../../actions/workflows/docs-freshness.yml)
+[![CI](https://github.com/Sertxito/boost_cloud/actions/workflows/ci.yml/badge.svg)](https://github.com/Sertxito/boost_cloud/actions/workflows/ci.yml)
+[![Docs Freshness](https://github.com/Sertxito/boost_cloud/actions/workflows/docs-freshness.yml/badge.svg)](https://github.com/Sertxito/boost_cloud/actions/workflows/docs-freshness.yml)
 
 Cloud boost for GitHub Copilot — 36 enterprise capabilities covering Azure and AWS. Standalone: one command installs agents, skills, prompts and instructions where Copilot discovers them.
 
@@ -34,7 +34,7 @@ npx boost-cloud
 | Skills | `.github/skills/<name>/SKILL.md` and `.agents/skills/<name>/SKILL.md` |
 | Prompts | `.github/prompts/*.prompt.md` |
 | Instructions | `.github/instructions/*.instructions.md` |
-| Global instructions | `.github/copilot-instructions.md` (only if the project has none) |
+| Global instructions | `.github/copilot-instructions.md` (or `.github/instructions/cloud-global.instructions.md` if a project file already exists) |
 
 Options: `--target <dir>`, `--force` (overwrite), `--dry-run`, `--no-agents-dir` (skip `.agents/skills`), `--check` (verify install), `--uninstall`.
 Existing files are never overwritten without `--force`, so several boosts can coexist in the same project.

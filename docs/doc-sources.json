@@ -4,16 +4,16 @@
       {
         "url": "https://docs.aws.amazon.com/appsync/latest/eventapi/event-api-welcome.html",
         "label": "AWS AppSync Event API",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"qC49O044tz4fOgEfnxZM6laksL0=-gzip\"",
+        "lastModified": "Fri, 04 Dec 2026 08:31:31 GMT"
       },
       {
         "url": "https://docs.aws.amazon.com/appsync/latest/devguide/resolver-reference-js-version.html",
         "label": "APPSYNC_JS Runtime Reference",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"BQpRhesfWTBBhDVscwNRSw4jyDc=-gzip\"",
+        "lastModified": "Fri, 04 Dec 2026 08:31:40 GMT"
       }
     ]
   },
@@ -22,16 +22,16 @@
       {
         "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/best-practices.html",
         "label": "CloudFormation Best Practices",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"aUGIhDjm0LW5acPvARfXktufiJY=-gzip\"",
+        "lastModified": "Fri, 04 Dec 2026 21:18:10 GMT"
       },
       {
         "url": "https://docs.aws.amazon.com/cdk/v2/guide/best-practices.html",
         "label": "CDK Best Practices",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"A22MCKmfdCE8Juffq9Y1fdQ9JYY=-gzip\"",
+        "lastModified": "Fri, 04 Dec 2026 08:32:26 GMT"
       }
     ]
   },
@@ -40,16 +40,16 @@
       {
         "url": "https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html",
         "label": "AWS Tagging Best Practices",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"9E3S63EKXDwNk5QT6w3qpmGtxRE=-gzip\"",
+        "lastModified": "Fri, 04 Dec 2026 08:33:47 GMT"
       },
       {
         "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/ops_org_cloud_model.html",
         "label": "Well-Architected OPS01",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"dvsGwmvve/WPLJzgcsEIIDGxVfU=-gzip\"",
+        "lastModified": "Fri, 04 Dec 2026 08:31:10 GMT"
       }
     ]
   },
@@ -58,9 +58,9 @@
       {
         "url": "https://learn.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-overview",
         "label": "Durable Functions Overview",
-        "lastChecked": null,
+        "lastChecked": "2026-12-06",
         "etag": null,
-        "lastModified": null
+        "lastModified": "Invalid Date"
       }
     ]
   },
@@ -69,9 +69,9 @@
       {
         "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-dotnet-class-library",
         "label": "Azure Functions .NET Class Library",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"K8wpNumykSZOfZ5kxsV1GHJt51k=\"",
+        "lastModified": "Fri, 18 Sep 2026 05:11:00 GMT"
       }
     ]
   },
@@ -80,9 +80,9 @@
       {
         "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node",
         "label": "Azure Functions Node.js Reference",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"xuB+1W2oorJPmWptwXzzB+9iWN8=\"",
+        "lastModified": "Mon, 09 Nov 2026 23:13:00 GMT"
       }
     ]
   },
@@ -91,16 +91,16 @@
       {
         "url": "https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-workflow-definition-language",
         "label": "Workflow Definition Language",
-        "lastChecked": null,
+        "lastChecked": "2026-12-06",
         "etag": null,
-        "lastModified": null
+        "lastModified": "Invalid Date"
       },
       {
         "url": "https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-limits-and-config",
         "label": "Logic Apps Limits and Configuration",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"9ipedBu6skHM4/MjBDxXxFt3gEY=\"",
+        "lastModified": "Thu, 29 Oct 2026 22:11:00 GMT"
       }
     ]
   },
@@ -109,23 +109,23 @@
       {
         "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming",
         "label": "CAF Naming Convention",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"b8LDnx8ErSC1QRq4gpyGWk+4Dfs=\"",
+        "lastModified": "Fri, 14 Aug 2026 22:06:00 GMT"
       },
       {
         "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations",
         "label": "CAF Resource Abbreviations",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"c7dKMZrHX/j96H5zxvqqQTOimTU=\"",
+        "lastModified": "Tue, 01 Dec 2026 01:03:00 GMT"
       },
       {
         "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/resource-name-rules",
         "label": "Azure Resource Name Rules",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"Y1b5OqzhUnQ/u/zU+WEnjyjJoM0=\"",
+        "lastModified": "Fri, 07 Aug 2026 17:22:00 GMT"
       }
     ]
   },
@@ -134,15 +134,15 @@
       {
         "url": "https://azure.github.io/Azure-Verified-Modules/",
         "label": "AVM Documentation",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "W/\"6b152fb9-a020\"",
+        "lastModified": "Sun, 06 Dec 2026 09:49:45 GMT"
       },
       {
         "url": "https://raw.githubusercontent.com/Azure/Azure-Verified-Modules/refs/heads/main/docs/static/module-indexes/BicepResourceModules.csv",
         "label": "AVM Bicep Module Index",
-        "lastChecked": null,
-        "etag": null,
+        "lastChecked": "2026-12-06",
+        "etag": "W/\"05c53a5cac4347a5c825cd7d7e29dcbf65f349d26190020622906639a0e8980d\"",
         "lastModified": null
       }
     ]
@@ -152,15 +152,15 @@
       {
         "url": "https://azure.github.io/Azure-Verified-Modules/",
         "label": "AVM Documentation",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "W/\"6b152fb9-a020\"",
+        "lastModified": "Sun, 06 Dec 2026 09:49:45 GMT"
       },
       {
         "url": "https://raw.githubusercontent.com/Azure/Azure-Verified-Modules/refs/heads/main/docs/static/module-indexes/TerraformResourceModules.csv",
         "label": "AVM Terraform Module Index",
-        "lastChecked": null,
-        "etag": null,
+        "lastChecked": "2026-12-06",
+        "etag": "W/\"91465cb25805f709ecf53734c2113a640ec31828f9184c1f4bb5f2b4d5c2a525\"",
         "lastModified": null
       }
     ]
@@ -170,9 +170,9 @@
       {
         "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/best-practices",
         "label": "Bicep Best Practices",
-        "lastChecked": null,
-        "etag": null,
-        "lastModified": null
+        "lastChecked": "2026-12-06",
+        "etag": "\"88BchFdpmI1B6R+4TLf1X1umjik=\"",
+        "lastModified": "Tue, 14 Jul 2026 22:16:00 GMT"
       }
     ]
   },
@@ -181,9 +181,9 @@
       {
         "url": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs",
         "label": "Terraform AzureRM Provider",
-        "lastChecked": null,
+        "lastChecked": "2026-12-06",
         "etag": null,
-        "lastModified": null
+        "lastModified": "Fri, 04 Dec 2026 23:48:01 GMT"
       }
     ]
   },
@@ -192,14 +192,14 @@
       {
         "url": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions",
         "label": "GitHub Actions Security Hardening",
-        "lastChecked": null,
+        "lastChecked": "2026-12-06",
         "etag": null,
         "lastModified": null
       },
       {
         "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
         "label": "GitHub Actions Workflow Syntax",
-        "lastChecked": null,
+        "lastChecked": "2026-12-06",
         "etag": null,
         "lastModified": null
       }
@@ -210,8 +210,8 @@
       {
         "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
         "label": "Kubernetes Pods",
-        "lastChecked": null,
-        "etag": null,
+        "lastChecked": "2026-12-06",
+        "etag": "W/\"8ce1fc85515396f81e52baadf8060b39-ssl\"",
         "lastModified": null
       }
     ]
@@ -221,7 +221,7 @@
       {
         "url": "https://owasp.org/www-project-top-ten/",
         "label": "OWASP Top Ten",
-        "lastChecked": null,
+        "lastChecked": "2026-12-06",
         "etag": null,
         "lastModified": null
       }
@@ -232,9 +232,9 @@
       {
         "url": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs",
         "label": "Terraform AzureRM Provider",
-        "lastChecked": null,
+        "lastChecked": "2026-12-06",
         "etag": null,
-        "lastModified": null
+        "lastModified": "Fri, 04 Dec 2026 23:48:01 GMT"
       }
     ]
   },
@@ -243,9 +243,64 @@
       {
         "url": "https://developer.hashicorp.com/terraform/language",
         "label": "Terraform Language Reference",
+        "lastChecked": "2026-12-06",
+        "etag": "\"rns4e8lhdh4rq8\"",
+        "lastModified": null
+      }
+    ]
+  },
+  "instructions/azure-devops-pipelines.instructions.md": {
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema",
+        "label": "Azure Pipelines YAML schema",
+        "lastChecked": "2026-12-06",
+        "etag": null,
+        "lastModified": "Invalid Date"
+      }
+    ]
+  },
+  "instructions/containerization-docker-best-practices.instructions.md": {
+    "sources": [
+      {
+        "url": "https://docs.docker.com/build/building/best-practices/",
+        "label": "Docker build best practices",
+        "lastChecked": "2026-12-06",
+        "etag": "W/\"5c7ea042dcad591e56655b0817d37985\"",
+        "lastModified": "Fri, 04 Dec 2026 16:03:24 GMT"
+      }
+    ]
+  },
+  "instructions/devops-core-principles.instructions.md": {
+    "sources": [
+      {
+        "url": "https://dora.dev/guides/dora-community/",
+        "label": "DORA community guidance",
         "lastChecked": null,
         "etag": null,
         "lastModified": null
+      }
+    ]
+  },
+  "instructions/draw-io.instructions.md": {
+    "sources": [
+      {
+        "url": "https://www.drawio.com/doc/",
+        "label": "draw.io documentation",
+        "lastChecked": null,
+        "etag": null,
+        "lastModified": null
+      }
+    ]
+  },
+  "instructions/terraform-sap-btp.instructions.md": {
+    "sources": [
+      {
+        "url": "https://registry.terraform.io/providers/SAP/btp/latest/docs",
+        "label": "Terraform SAP BTP provider",
+        "lastChecked": "2026-12-06",
+        "etag": null,
+        "lastModified": "Fri, 04 Dec 2026 23:48:01 GMT"
       }
     ]
   }
